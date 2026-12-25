@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>含研究所实验室_科研检测服务平台_实验室设备与认证</title>
+<meta name="description" content="含研究所实验室提供科研检测、实验室设备与认证服务，覆盖材料、环境、生医方向，支持一站式委托与报告追溯。">
+<meta name="keywords" content="含研究所实验室,实验室检测,科研检测平台,材料检测,环境监测,实验室认证">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#123f5a">
+<link rel="canonical" href="https://www.hanyan-lab.example/">
+<meta property="og:title" content="含研究所实验室_科研检测服务平台_实验室设备与认证">
+<meta property="og:description" content="含研究所实验室提供科研检测、实验室设备与认证服务，覆盖材料、环境、生医方向，支持一站式委托与报告追溯。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=70">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "含研究所实验室",
+  "url": "https://www.hanyan-lab.example/",
+  "logo": "https://www.hanyan-lab.example/logo.svg",
+  "description": "含研究所实验室是面向科研机构与产业客户的综合检测与实验室服务平台，提供材料分析、环境监测、生物样本检测与实验室设备认证。",
+  "foundingDate": "2011-03-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "浦东新区科苑路 88 号 6 号楼"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-21-5566-0188",
+    "contactType": "customer service",
+    "areaServed": "CN",
+    "availableLanguage": ["Chinese"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123f5a;
+  --brand-2:#1f6f8b;
+  --accent:#d98c4a;
+  --accent-soft:#f4e6d8;
+  --ink:#1c2b33;
+  --ink-soft:#4c606b;
+  --line:#d9e2e7;
+  --surface:#ffffff;
+  --surface-2:#f2f7f9;
+  --shadow:0 10px 30px rgba(18,63,90,.10);
+  --radius:14px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.28;color:var(--brand);margin:0 0 .5em}
+h1{font-size:clamp(1.7rem,1.1rem + 2.6vw,2.9rem)}
+h2{font-size:clamp(1.35rem,.95rem + 1.5vw,2.1rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;min-height:68px}
+.logo{
+  display:flex;align-items:center;gap:9px;
+  font-weight:800;font-size:1.16rem;color:var(--brand);letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:9px 13px;border-radius:9px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--surface-2);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  margin-left:auto;display:none;width:44px;height:42px;border:1px solid var(--line);
+  background:var(--surface);border-radius:10px;cursor:pointer;position:relative;
+}
+.nav-toggle span,.nav-toggle span::before,.nav-toggle span::after{
+  position:absolute;left:50%;transform:translateX(-50%);
+  width:20px;height:2px;background:var(--brand);border-radius:2px;content:"";transition:.25s;
+}
+.nav-toggle span{top:50%;margin-top:-1px}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translate(-50%,6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translate(-50%,-6px) rotate(-45deg)}
+.header-cta{
+  background:var(--accent);color:#fff;padding:9px 16px;border-radius:999px;
+  font-size:.9rem;font-weight:700;white-space:nowrap;transition:filter .2s,transform .2s;
+}
+.header-cta:hover{color:#fff;filter:brightness(1.06);transform:translateY(-1px)}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(31,111,139,.16),transparent 70%),
+    linear-gradient(180deg,#f6fbfd,#ffffff 70%);
+  padding:clamp(40px,6vw,78px) 0 clamp(34px,5vw,62px);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:var(--accent-soft);
+  color:#8a5323;padding:6px 14px;border-radius:999px;font-size:.83rem;font-weight:700;margin-bottom:16px;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1 em{font-style:normal;color:var(--brand-2);position:relative;white-space:nowrap}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(18,63,90,.22)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--surface);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:520px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+.hero-media{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:16px;left:16px;right:16px;
+  background:rgba(255,255,255,.94);border-radius:12px;padding:10px 14px;
+  display:flex;gap:10px;align-items:center;font-size:.85rem;color:var(--ink-soft);font-weight:600;
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:#3aa76d;flex:0 0 auto}
+
+/* 通用区块 */
+section{scroll-margin-top:76px}
+.section{padding:clamp(44px,6vw,80px) 0}
+.section-alt{background:var(--surface-2)}
+.section-head{max-width:720px;margin-bottom:clamp(24px,3vw,40px)}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:10px;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3.5vw,48px);align-items:center}
+.about-media{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{aspect-ratio:16/11;object-fit:cover}
+.about-points{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.about-points li{position:relative;padding-left:26px;color:var(--ink-soft)}
+.about-points li::before{
+  content:"";position:absolute;left:0;top:.68em;width:12px;height:12px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+}
+
+/* 服务卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(14px,2vw,22px)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;position:relative;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d3de}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;
+  background:linear-gradient(140deg,#e4f0f5,#f8ede1);color:var(--brand);font-size:1.1rem;font-weight:800;
+}
+.card h3{margin-bottom:8px}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:14px}
+.card .meta{margin-top:auto;font-size:.82rem;color:var(--brand-2);font-weight:700}
+.card .fav-btn{
+  position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;
+  border:1px solid var(--line);background:var(--surface);cursor:pointer;font-size:.95rem;
+  color:#9fb2bc;transition:.2s;display:grid;place-items:center;font-family:inherit;
+}
+.card .fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.card .fav-btn.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+
+/* 筛选与实验室 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:11px 15px;border-radius:10px;
+  border:1px solid var(--line);font-size:.94rem;font-family:inherit;color:var(--ink);
+  background:var(--surface);transition:.2s;
+}
+.filter-bar input[type="search"]:focus{outline:3px solid rgba(31,111,139,.22);border-color:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:var(--surface);
+  color:var(--ink-soft);font-size:.86rem;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin-bottom:16px}
+.lab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:clamp(16px,2.2vw,24px)}
+.lab-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.lab-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.lab-card .thumb{position:relative;overflow:hidden}
+.lab-card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.lab-card:hover .thumb img{transform:scale(1.05)}
+.lab-card .tag{
+  position:absolute;top:12px;left:12px;background:rgba(18,63,90,.86);color:#fff;
+  font-size:.76rem;font-weight:700;padding:5px 11px;border-radius:999px;
+}
+.lab-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.lab-body h3{font-size:1.06rem;margin:0}
+.lab-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.lab-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px;border-top:1px dashed var(--line);margin-top:4px}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);
+  color:var(--ink-soft);border-radius:999px;padding:6px 13px;font-size:.84rem;font-weight:700;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5323}
+.lab-price{font-weight:800;color:var(--brand);font-size:.95rem}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:38px 16px;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--surface);
+}
+
+/* 流程时间线 */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;counter-reset:step}
+.tstep{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;position:relative}
+.tstep::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:20px;width:34px;height:34px;border-radius:10px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(18,63,90,.25);
+}
+.tstep h3{margin:14px 0 8px;font-size:1.02rem}
+.tstep p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* 新闻 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.news{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news img{aspect-ratio:16/9;object-fit:cover}
+.news .nbody{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.news time{font-size:.8rem;color:var(--accent);font-weight:700}
+.news h3{font-size:1.02rem;margin:0}
+.news p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.news .more{font-size:.86rem;font-weight:700;color:var(--brand-2);background:none;border:none;padding:0;cursor:pointer;text-align:left;font-family:inherit}
+.news .more:hover{color:var(--accent)}
+.news .extra{display:none;font-size:.88rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:10px}
+.news.open .extra{display:block}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:900px}
+.qa{border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.qa summary{
+  list-style:none;cursor:pointer;padding:16px 20px;font-weight:700;color:var(--brand);
+  display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:.98rem;
+}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font-size:1.3rem;color:var(--accent);flex:0 0 auto;line-height:1;transition:transform .2s}
+.qa[open] summary::after{content:"–"}
+.qa .ans{padding:0 20px 18px;color:var(--ink-soft);font-size:.94rem}
+
+/* 联系 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3vw,44px);align-items:start}
+.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.contact-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:14px}
+.contact-list li{display:flex;gap:12px;font-size:.94rem;color:var(--ink-soft)}
+.contact-list strong{color:var(--brand);display:block;font-size:.88rem}
+.form-row{display:grid;gap:8px;margin-bottom:14px}
+.form-row label{font-size:.86rem;font-weight:700;color:var(--brand)}
+.form-row input,.form-row textarea,.form-row select{
+  width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:var(--surface);transition:.2s;
+}
+.form-row textarea{min-height:96px;resize:vertical}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{outline:3px solid rgba(31,111,139,.2);border-color:var(--brand-2)}
+.form-msg{font-size:.88rem;color:#2f7d55;font-weight:700;min-height:1.4em}
+
+/* 悬浮工具 */
+.float-tools{
+  position:fixed;right:16px;bottom:20px;display:flex;flex-direction:column;gap:10px;z-index:90;
+}
+.tool-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--surface);
+  color:var(--brand);font-size:1rem;cursor:pointer;box-shadow:0 6px 18px rgba(18,63,90,.14);
+  display:grid;place-items:center;transition:.22s;font-family:inherit;
+}
+.tool-btn:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+#toTop{opacity:0;pointer-events:none;transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  font-weight:700;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+.site-footer{background:#0e3348;color:#c7d8e1;padding:clamp(38px,5vw,58px) 0 24px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:14px}
+.site-footer a{color:#c7d8e1;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.footer-brand p{font-size:.9rem;color:#a9c1cd;max-width:34ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.84rem;color:#93aebc;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .about-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--surface);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:10px 16px 16px;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:2px}
+  .nav a{padding:12px 14px}
+  .header-cta{display:none}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .float-tools{right:12px;bottom:14px}
+}
+@media (max-width:520px){
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .wrap{padding:0 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="含研究所实验室 首页">
+      <span class="logo-mark" aria-hidden="true">含研</span>
+      <span>含研究所实验室</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="打开或关闭导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于实验室</a></li>
+        <li><a href="#services">检测服务</a></li>
+        <li><a href="#labs">实验室单元</a></li>
+        <li><a href="#process">委托流程</a></li>
+        <li><a href="#news">科研资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">预约检测</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">科研检测 · 实验室服务 · 认证支持</span>
+        <h1>含研究所实验室：让每一次<em>实验数据</em>都经得起复核</h1>
+        <p class="lead">含研究所实验室依托材料、环境、生物医学三大实验平台，为高校课题组、研发企业与第三方机构提供可追溯的检测服务、设备共享与体系认证支持。从样品接收、方法确认到报告签发，全流程在同一套质量体系下运行。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#labs">查看实验单元</a>
+          <a class="btn btn-ghost" href="#process">了解委托流程</a>
+        </div>
+        <div class="hero-stats" aria-label="实验室关键数据">
+          <div class="stat"><b>14 年</b><span>实验室运行经验</span></div>
+          <div class="stat"><b>320+</b><span>在检方法项目</span></div>
+          <div class="stat"><b>96.4%</b><span>年度复购委托占比</span></div>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1000&q=70" alt="含研究所实验室检测人员在洁净环境中操作精密分析仪器" width="1000" height="750" loading="eager" decoding="async">
+        <figcaption class="hero-badge"><i aria-hidden="true"></i>洁净分析区 7×12 小时开放，样品状态实时可查</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=900&q=70" alt="含研究所实验室科研人员在通风橱前进行材料样品前处理" width="900" height="620" loading="lazy" decoding="async">
+        </div>
+        <div>
+          <div class="section-head" style="margin-bottom:14px">
+            <span class="kicker">About Lab</span>
+            <h2>一家把“可复核”写进流程的综合实验室</h2>
+          </div>
+          <p>含研究所实验室成立于 2011 年，位于上海浦东科苑路，拥有材料表征、环境监测、生物样本三大实验板块和独立的样品管理库。实验室不以“数量”堆砌能力，而是围绕方法确认、数据留痕与报告复现性建立完整档案，让客户在项目评审、阶段验收与争议复检时能够直接调用原始记录。</p>
+          <p>我们服务的对象包括高校课题组、新材料研发企业、环保工程承包方与质量管理部门。检测任务由项目负责人统一编排，实验员、审核员、签发人三级分离，确保每一份报告都能回溯到具体样本编号、仪器编号与方法版本。</p>
+          <ul class="about-points">
+            <li>三级复核制度：实验、审核、签发职责分离，避免同人自检</li>
+            <li>样本全周期管理：入库、拆分、留样、销毁节点均留有时间戳</li>
+            <li>仪器期间核查：关键设备每月核查，数据同步至限用法管系统</li>
+            <li>方法持续更新：紧跟标准换版，旧方法执行过渡期标注</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section class="section section-alt" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Services</span>
+        <h2>覆盖三大学科的检测服务矩阵</h2>
+        <p>含研究所实验室按样品类型与应用目标划分服务线，客户可按“样品—指标—用途”快速定位，并在线比对周期与费用区间。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <button class="fav-btn" type="button" data-fav aria-pressed="false" aria-label="收藏：材料与失效分析">☆</button>
+          <span class="icon" aria-hidden="true">材</span>
+          <h3>材料与失效分析</h3>
+          <p>金属成分、涂层厚度、断口形貌、热重与红外分析，配合显微观察形成失效链条判断，适用于新材料选型与量产异常排查。</p>
+          <span class="meta">周期 3–7 个工作日</span>
+        </article>
+        <article class="card">
+          <button class="fav-btn" type="button" data-fav aria-pressed="false" aria-label="收藏：环境监测与水质检测">☆</button>
+          <span class="icon" aria-hidden="true">环</span>
+          <h3>环境监测与水质检测</h3>
+          <p>地表水、废水、土壤与废气样品的主要指标检测，支持点位布设建议、平行样质控与数据趋势对比，便于环保验收归档。</p>
+          <span class="meta">周期 5–10 个工作日</span>
+        </article>
+        <article class="card">
+          <button class="fav-btn" type="button" data-fav aria-pressed="false" aria-label="收藏：生物样本与表征">☆</button>
+          <span class="icon" aria-hidden="true">生</span>
+          <h3>生物样本与表征</h3>
+          <p>细胞活力、蛋白定量、纯度分析与制剂稳定性考察，注重生物安全分区与耗材批次记录，支撑课题数据与产品开发验证。</p>
+          <span class="meta">周期 4–8 个工作日</span>
+        </article>
+        <article class="card">
+          <button class="fav-btn" type="button" data-fav aria-pressed="false" aria-label="收藏：实验室认证支持">☆</button>
+          <span class="icon" aria-hidden="true">认</span>
+          <h3>实验室认证支持</h3>
+          <p>面向自建实验室的体系梳理、文件模板、内审辅导与能力验证准备，帮助实验室在评审前完成自检与整改闭环。</p>
+          <span class="meta">周期 20–60 个工作日</span>
+        </article>
+        <article class="card">
+          <button class="fav-btn" type="button" data-fav aria-pressed="false" aria-label="收藏：设备共享与校准">☆</button>
+          <span class="icon" aria-hidden="true">器</span>
+          <h3>设备共享与校准</h3>
+          <p>大型分析仪器的时段共享、样品前处理配套与定期校准提醒，客户可提前预约时段，减少排队等待与重复送样。</p>
+          <span class="meta">按小时预约</span>
+        </article>
+        <article class="card">
+          <button class="fav-btn" type="button" data-fav aria-pressed="false" aria-label="收藏：方法开发与验证">☆</button>
+          <span class="icon" aria-hidden="true">法</span>
+          <h3>方法开发与验证</h3>
+          <p>针对非常规样品开发检测方法，输出线性、精密度、回收率与检出限记录，形成可直接引用的内部方法文件。</p>
+          <span class="meta">周期 2–4 周</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实验室单元 -->
+  <section class="section" id="labs">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Lab Units</span>
+        <h2>含研究所实验室的六个实验单元</h2>
+        <p>可通过关键词搜索或按学科标签筛选，快速找到与您样品类型匹配的实验单元。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="labSearch" placeholder="输入样品、指标或单元名称，例如：涂层、水质、蛋白" aria-label="搜索实验单元">
+        <div class="chips" role="group" aria-label="按学科筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="材料" aria-pressed="false">材料</button>
+          <button class="chip" type="button" data-filter="环境" aria-pressed="false">环境</button>
+          <button class="chip" type="button" data-filter="生物" aria-pressed="false">生物</button>
+          <button class="chip" type="button" data-filter="设备" aria-pressed="false">设备</button>
+        </div>
+      </div>
+      <p class="result-hint" id="labHint" aria-live="polite">当前显示 6 个实验单元</p>
+
+      <div class="lab-grid" id="labGrid">
+        <article class="lab-card" data-cat="材料" data-key="失效 显微 断口 金属 涂层 材料薄弱">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=800&q=70" alt="含研究所实验室材料失效分析单元使用扫描电镜观察断口" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">材料</span>
+          </div>
+          <div class="lab-body">
+            <h3>材料失效分析单元</h3>
+            <p>聚焦解构材料薄弱环节，以断口形貌、成分偏析与热处理痕迹相互印证，输出可落地的改进建议。</p>
+            <div class="lab-foot">
+              <span class="lab-price">报告 3 个工作日</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">👍 赞 <span class="count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="lab-card" data-cat="材料" data-key="涂层 厚度 附着力 表面处理 材料">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="含研究所实验室涂层与表面处理单元进行样品厚度测量" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">材料</span>
+          </div>
+          <div class="lab-body">
+            <h3>涂层与表面处理单元</h3>
+            <p>测量涂层厚度均匀性、附着等级与耐盐雾表现，为涂装工艺调整与供应商比价提供依据。</p>
+            <div class="lab-foot">
+              <span class="lab-price">报告 4 个工作日</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">👍 赞 <span class="count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="lab-card" data-cat="环境" data-key="水质 废水 地表水 监测 环保 环境">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=70" alt="含研究所实验室水质分析单元使用分光光度计检测水样" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">环境</span>
+          </div>
+          <div class="lab-body">
+            <h3>水质与 wastewater 分析单元</h3>
+            <p>覆盖常规理化指标与特征污染物检测，支持平行样与空白样质控，数据可直接用于环保验收材料。</p>
+            <div class="lab-foot">
+              <span class="lab-price">报告 5 个工作日</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">👍 赞 <span class="count">172</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="lab-card" data-cat="生物" data-key="细胞 蛋白 纯度 制剂 生物样本">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1583912268183-e3e6e2b2d1c9?auto=format&fit=crop&w=800&q=70" alt="含研究所实验室生物样本单元在生物安全柜内处理细胞样品" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">生物</span>
+          </div>
+          <div class="lab-body">
+            <h3>生物样本表征单元</h3>
+            <p>开展细胞活力、蛋白定量与样品纯度评估，配合稳定性观察给出阶段性数据趋势判断。</p>
+            <div class="lab-foot">
+              <span class="lab-price">报告 6 个工作日</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">👍 赞 <span class="count">143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="lab-card" data-cat="设备" data-key="仪器 共享 校准 预约 设备">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&w=800&q=70" alt="含研究所实验室设备共享中心一排精密分析仪器" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">设备</span>
+          </div>
+          <div class="lab-body">
+            <h3>仪器共享与校准单元</h3>
+            <p>提供大型设备分时段预约、开机耗材配套与校准台账管理，让课题组与企业共用高端仪器而不重复投入。</p>
+            <div class="lab-foot">
+              <span class="lab-price">按时段预约</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">👍 赞 <span class="count">85</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="lab-card" data-cat="环境" data-key="土壤 废气 采样 点位 环境监测">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=800&q=70" alt="含研究所实验室环境监测人员在户外采集土壤与气体样品" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">环境</span>
+          </div>
+          <div class="lab-body">
+            <h3>土壤与气体采样单元</h3>
+            <p>协助设计采样点位与频次，完成现场采样、运输保存与实验室检测的完整衔接，降低样品失真风险。</p>
+            <div class="lab-foot">
+              <span class="lab-price">报告 7 个工作日</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">👍 赞 <span class="count">64</span></button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="labEmpty" hidden>没有匹配的实验单元，请更换关键词或清空筛选条件。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section class="section section-alt" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Workflow</span>
+        <h2>五步完成一次含研究所实验室的委托检测</h2>
+        <p>流程越清晰，返工越少。含研究所实验室把常见沟通节点前置，客户在每个环节都能确认进度。</p>
+      </div>
+      <div class="timeline">
+        <div class="tstep">
+          <h3>需求沟通</h3>
+          <p>明确样品类型、检测目的与使用场景，项目负责人给出方法建议与费用区间。</p>
+        </div>
+        <div class="tstep">
+          <h3>送样登记</h3>
+          <p>填写委托单并完成样品编号，特殊保存要求的样品同步标注运输温度与避光条件。</p>
+        </div>
+        <div class="tstep">
+          <h3>方法确认</h3>
+          <p>核对现行标准有效性，必要时开展预实验，确认前处理方式与仪器参数后再批量检测。</p>
+        </div>
+        <div class="tstep">
+          <h3>检测与复核</h3>
+          <p>实验员按作业指导书执行，质控样与平行样同步运行，数据经审核员逐项复核。</p>
+        </div>
+        <div class="tstep">
+          <h3>报告签发</h3>
+          <p>签发人确认结论与方法依据后出报告，原始记录留存备查，支持后续复检对照。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Insights</span>
+        <h2>实验室动态与科研资讯</h2>
+        <p>记录含研究所实验室的方法更新、设备升级与行业观察，帮助客户理解检测结果背后的判断依据。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=70" alt="含研究所实验室新引入的高分辨分析仪器与配套工作站" width="800" height="450" loading="lazy" decoding="async">
+          <div class="nbody">
+            <time datetime="2026-12-18">2026-12-18</time>
+            <h3>材料表征平台新增高分辨成像配置</h3>
+            <p>新配置投入后，微区形貌观察与成分点扫描可在同一工位完成，断口类样品的排队时间预计缩短约三分之一。</p>
+            <button class="more" type="button" data-more aria-expanded="false">展开详情</button>
+            <div class="extra">配套工作站同步升级了图像标定功能，观察照片可直接输出比例尺与采集参数，便于论文插图与报告附件的规范排版。</div>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=70" alt="含研究所实验室环境监测团队讨论水样点位布设方案" width="800" height="450" loading="lazy" decoding="async">
+          <div class="nbody">
+            <time datetime="2026-11-29">2026-11-29</time>
+            <h3>水质项目点位布设的三点经验</h3>
+            <p>点位代表性不足往往比检测误差更影响结论。我们在多个验收项目中总结了取水口选择、平行样设置与时段覆盖的注意点。</p>
+            <button class="more" type="button" data-more aria-expanded="false">展开详情</button>
+            <div class="extra">建议在排放口上下游各设一个断面，并保留一支现场空白；若流速波动明显，应增加采样时段覆盖，避免单点数据被误读为全天水平。</div>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=70" alt="含研究所实验室认证辅导现场核对实验室质量文件" width="800" height="450" loading="lazy" decoding="async">
+          <div class="nbody">
+            <time datetime="2026-10-15">2026-10-15</time>
+            <h3>自建实验室评审前的自查清单</h3>
+            <p>认证辅导中反复出现的扣分点集中在记录完整性与人员授权。我们整理了一份可在评审前两周使用的自查表。</p>
+            <button class="more" type="button" data-more aria-expanded="false">展开详情</button>
+            <div class="extra">自查重点包括：仪器使用记录是否与检测报告时间线一致、方法版本是否受控、人员上岗授权是否覆盖所承担项目、留样期限与销毁记录是否闭合。</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于含研究所实验室的常见问题</h2>
+        <p>点击问题展开答案，若仍有疑问可在页面底部留下联系方式。</p>
+      </div>
+      <div class="faq">
+        <details class="qa">
+          <summary>检测报告能否用于项目验收或成果申报？</summary>
+          <div class="ans">含研究所实验室出具的报告包含方法依据、仪器信息、检测条件与结论，并配套原始记录存档。多数高校课题组与企业项目验收可直接引用，具体格式要求可提前告知项目负责人进行适配。</div>
+        </details>
+        <details class="qa">
+          <summary>样品需要提前做哪些准备？</summary>
+          <div class="ans">建议提供样品名称、来源、批号与预期检测指标。对温度敏感、易挥发或需避光的样品，请在委托单中注明保存条件，并在运输时使用相应包装，以保证入库时的样品状态可追溯。</div>
+        </details>
+        <details class="qa">
+          <summary>加急检测如何安排？</summary>
+          <div class="ans">在仪器时段与质控条件允许的情况下可申请加急，含研究所实验室会优先锁定实验时段并压缩数据复核排队时间。加急通常影响周期而非方法，检测项目与质控要求不因加急而减少。</div>
+        </details>
+        <details class="qa">
+          <summary>报告后续如需复检怎么办？</summary>
+          <div class="ans">留样期内可凭报告编号申请复检，实验室按原方法重新测试并与历史数据比对。若两次结果存在差异，将启动原因排查，从样品状态、前处理过程与仪器状态三方面逐项复核。</div>
+        </details>
+        <details class="qa">
+          <summary>能否只做部分指标或单项咨询？</summary>
+          <div class="ans">可以。含研究所实验室支持单项指标检测与方法可行性咨询，尤其适合研发阶段的小批量样品。咨询结果会说明推荐方法、样品量要求与大致周期，便于客户安排后续送样。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>与含研究所实验室取得联系</h2>
+        <p>留下需求说明，项目负责人会在一个工作日内回复方法与周期建议。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>实验室信息</h3>
+          <p style="color:var(--ink-soft)">上海浦东新区科苑路 88 号 6 号楼，样品接收时间 9:00–17:30（周一至周六）。</p>
+          <ul class="contact-list">
+            <li><span aria-hidden="true">☎</span><div><strong>委托咨询</strong>+86-21-5566-0188</div></li>
+            <li><span aria-hidden="true">✉</span><div><strong>项目邮箱</strong>service@hanyan-lab.example</div></li>
+            <li><span aria-hidden="true">◎</span><div><strong>样品寄送</strong>请附委托单编号，并在外箱标注“实验室样品”</div></li>
+            <li><span aria-hidden="true">⏱</span><div><strong>常规回复</strong>1 个工作日内给出方法建议与费用区间</div></li>
+          </ul>
+        </div>
+        <form class="contact-card" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="cName">联系人</label>
+            <input id="cName" name="name" type="text" placeholder="请输入姓名或课题组名称" autocomplete="name" required>
+          </div>
+          <div class="form-row">
+            <label for="cType">样品类型</label>
+            <select id="cType" name="type">
+              <option>材料类样品</option>
+              <option>水质与环境样品</option>
+              <option>生物样本</option>
+              <option>仪器共享预约</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="cMsg">需求说明</label>
+            <textarea id="cMsg" name="msg" placeholder="请描述检测目的、样品数量与期望周期" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>含研究所实验室</h3>
+        <p>综合科研检测与实验室服务平台，专注材料分析、环境监测、生物样本表征与实验室认证支持，让数据可复核、流程可追溯。</p>
+      </div>
+      <div>
+        <h3>检测服务</h3>
+        <ul>
+          <li><a href="#services">材料与失效分析</a></li>
+          <li><a href="#services">环境监测与水质检测</a></li>
+          <li><a href="#services">生物样本与表征</a></li>
+          <li><a href="#services">实验室认证支持</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">关于实验室</a></li>
+          <li><a href="#labs">实验单元</a></li>
+          <li><a href="#process">委托流程</a></li>
+          <li><a href="#news">科研资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#contact">预约检测</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li>电话：+86-21-5566-0188</li>
+          <li>邮箱：service@hanyan-lab.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 含研究所实验室 版权所有</span>
+      <span>上海 · 浦东新区科苑路 88 号 6 号楼</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="tool-btn" id="copyLink" type="button" aria-label="复制当前页面链接" title="复制链接">🔗</button>
+  <button class="tool-btn" id="toTop" type="button" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) navLinks[idx].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 实验单元筛选 */
+  var grid = document.getElementById('labGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.lab-card'));
+  var emptyEl = document.getElementById('labEmpty');
+  var hintEl = document.getElementById('labHint');
+  var searchInput = document.getElementById('labSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKey = !q || key.toLowerCase().indexOf(q) > -1;
+      var show = matchCat && matchKey;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyEl.hidden = shown !== 0;
+    hintEl.textContent = '当前显示 ' + shown + ' 个实验单元' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = String(Math.max(0, n - 1));
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = String(n + 1);
+        toast('已为「' + btn.closest('.lab-card').querySelector('h3').textContent + '」点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★' : '☆';
+      toast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 资讯展开 */
+  document.querySelectorAll('[data-more]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var art = btn.closest('.news');
+      var open = art.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起详情' : '展开详情';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    function done(){ toast('页面链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('contactForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var text = document.getElementById('cMsg').value.trim();
+    if(!name || !text){
+      msg.style.color = '#b4532a';
+      msg.textContent = '请填写联系人与需求说明后再提交。';
+      return;
+    }
+    msg.style.color = '#2f7d55';
+    msg.textContent = '需求已收到，含研究所实验室项目负责人将在一个工作日内与您联系。';
+    form.reset();
+    toast('提交成功，感谢您的咨询');
+  });
+})();
+</script>
+</body>
+</html>
